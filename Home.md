@@ -2,7 +2,7 @@ Welcome to the TOPD wiki!
 
 05.04.2017
 
-Rei Mandija did an interview yesterday in a police department with one of the engineer.
+Rei Mandija did an interview yesterday in a police department with one of the engineers.
 It was an informal interview, discussed about basic structures and the work divided there.
 Today he explained to every one of us what information he gathered in order to have a more clear
 understanding about the hierarchy of the department.
