@@ -5,8 +5,7 @@ Welcome to the TOPD wiki!
 During this whole week each of us had to work on the tasks given. 
 We took a look on Symfony and learned how it works to have a clear idea with what we are going to use for the project.
 Ledio, Ergert and Varis started to read about the front-end and sketched a prior design of the website.
-On the other hand Rei and Egi started learning about the Android app and Geri worked on the back-end.
-All of the team took care of the documentations. 
+On the other hand Rei and Egi started learning about the Android app and Geri worked on the back-end, also they took care about the documentations.
 
 
 05.04.2017
