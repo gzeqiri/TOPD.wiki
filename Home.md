@@ -1,9 +1,18 @@
 Welcome to the TOPD wiki!
 
+18.04.2017
+
+Today Geri held a meeting where it was discussed about the documentation format. He installed Symfony on Ubuntu and has started step by step his code part.
+The whole week Rei and Egi completed the documentations about the requirements and user stories that were asked to be completed before the deadline.
+Ergert took a look at jQueries and Javascript and together with Ledio and Varis continued in working with the front-end part.
+
+
+
+
 12.04.2017
 
 During this whole week each of us had to work on the tasks given. 
-We took a look on Symfony and learned how it works to have a clear idea with what we are going to use for the project.
+We took a look on Symfony and checked the tutorials to have a clear idea with what we are going to use for the project.
 Ledio, Ergert and Varis started to read about the front-end and sketched a prior design of the website.
 On the other hand Rei and Egi started learning about the Android app and Geri worked on the back-end, also they took care about the documentations.
 
