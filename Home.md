@@ -1,5 +1,11 @@
 Welcome to the TOPD wiki!
 
+26.04.2017
+
+On friday Rei Geri and Egi held a meeting to discuss about user scenarios/cases and activity diagram. After arriving in a conclusion how every task should be executed, Rei and Egi wrote the respective documents.
+
+
+
 18.04.2017
 
 Today Geri held a meeting where it was discussed about the documentation format. He installed Symfony on Ubuntu and has started step by step his code part.
