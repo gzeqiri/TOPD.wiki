@@ -2,7 +2,7 @@ Welcome to the TOPD wiki!
 
 26.04.2017
 
-On friday Rei Geri and Egi held a meeting to discuss about user scenarios/cases and activity diagram. After arriving in a conclusion how every task should be executed, Rei and Egi wrote the respective documents.
+On Friday Rei Geri and Egi held a meeting to discuss about user scenarios/cases and activity diagram. After arriving in a conclusion how every task should be executed, Rei and Egi wrote the respective documents.
 
 
 
