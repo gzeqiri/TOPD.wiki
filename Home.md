@@ -1,5 +1,14 @@
 Welcome to the TOPD wiki!
 
+22.05.2017
+
+Today, as professor Igli spotted, we did significant improvement on our requirements analysis and specifications.
+All of these changes are reflected on the document. It was discussed about the sequential diagrams and class diagrams. 
+After developing all the diagrams, the team will be divided into two groups, one handling the sequential diagrams and the other the class diagrams, reflected in the official document. 
+
+
+
+
 26.04.2017
 
 On Friday Rei Geri and Egi held a meeting to discuss about user scenarios/cases/sketches and activity diagram. After arriving in a conclusion how every task should be executed, Rei and Egi wrote the respective documents. All three did the user sketches
