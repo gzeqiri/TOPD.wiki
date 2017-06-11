@@ -4,6 +4,9 @@ Welcome to the TOPD wiki!
 During the week Geri finished the Android App.
 Rei and Egi did State & Swim Lane Diagram also worked with the front-end part of the application.
 
+31.06.2017
+Egi and Rei: Sequence,Collaboration,Component and Deployment Diagram
+Geri started with Android App.
 
 22.05.2017
 
