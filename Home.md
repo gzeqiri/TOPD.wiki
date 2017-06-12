@@ -1,5 +1,8 @@
 Welcome to the TOPD wiki!
 
+12.06.2017
+Held a meeting where we finalized the documentation and the code.
+
 10.06.2017
 During the week Geri finished the Android App.
 Rei and Egi did State & Swim Lane Diagram also worked with the front-end part of the application.
